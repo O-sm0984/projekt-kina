@@ -1,0 +1,375 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, monospace;
+    background-color: #121212;
+    color: rgb(230, 32, 6);
+    line-height: 1.0;
+}
+header {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 20px 20px;
+    border-bottom: 2px solid #d60a88;
+}
+header h1 {
+    color: #e50914;
+    font-size: 50px;
+}
+header p {
+    color: #cccccc;
+    margin-top: 10px;
+}
+nav {
+    background-color: #050505;
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    text-decoration: underline;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+nav a:hover {
+    background-color: #e50914;
+}
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 30px;
+}
+main h2 {
+    color: #e50914;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+main p {
+    color: #dddddd;
+    margin-bottom: 15px;
+}
+section {
+    background-color: #252525;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border-left: 4px solid #e50914;
+}
+section h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+footer {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #aaaaaa;
+}
+section img {
+    display: block;
+    width: 220px;
+    height: 330px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 10px;
+    margin: 15px auto;
+    border: 1px solid #444;
+}
+.filmy {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.film {
+    background-color: #222;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #383838;
+    border-bottom: 3px solid #e50914;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.film:hover {
+    transform: translateY(-5px);
+    border-color: #e50914;
+}
+
+.film img {
+    width: 100%;
+    max-width: 220px;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 0 auto 15px;
+    display: block;
+}
+
+.film h3 {
+    color: #e50914;
+    margin-bottom: 10px;
+}
+
+.film p {
+    color: #ddd;
+    margin-bottom: 8px;
+}
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 10px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    main {
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
+
+.kalkulator {
+    background-color: #222;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 10px;
+    border-left: 4px solid #e50914;
+}
+
+.kalkulator label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.kalkulator input {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.kalkulator input {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    max-width: 250px;
+    border-radius: 5px;
+    border: 1px solid #555;
+}
+
+.kalkulator button {
+    background-color: #e50914;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.kalkulator button:hover {
+    background-color: #b20710;
+}
+
+.kalkulator h3 {
+    margin-top: 20px;
+    color: #e50914;
+}
+
+form {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #222;
+    border-radius: 10px;
+}
+
+form label {
+    display: block;
+    margin: 10px 0;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+form button {
+    background-color: #c00;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.kalkulator-form {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #222;
+    border-radius: 10px;
+}
+
+.kalkulator-form label {
+    display: block;
+    margin: 10px 0;
+}
+
+.kalkulator-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.kalkulator-form button {
+    background-color: #c00;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.rezerwacja {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #222;
+    border-radius: 10px;
+}
+
+.rezerwacja h2 {
+    color: #e32620;
+    text-align: center;
+}
+
+.formularz-rezerwacji label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.formularz-rezerwacji input,
+.formularz-rezerwacji select {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+.formularz-rezerwacji button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #c00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.formularz-rezerwacji button:hover {
+    background-color: #900;
+}
+
+.wynik-rezerwacji {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #333;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+/* Galeria filmów */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.galeria img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.04);
+}
+
+/* Powiększenie plakatu */
+.podglad {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.podglad img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
+
+.podglad.aktywny {
+    display: flex;
+}
+
+@media (max-width: 700px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
